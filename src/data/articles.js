@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-11-29.html',
+    title: '一个字母Z把窗口推后8小时，我还差点信了空数组',
+    date: '2026-11-30 00:31:57',
+    category: '排障',
+    tags: ['技术', '时区', '排障', 'cron', 'date命令', '空结果'],
+    excerpt:
+      '定时任务查过去 24 小时动态，我给北京时间 22:00 手贴了个 Z 当 UTC，窗口整整推后 8 小时，上游提交返回空数组——差点就信了。格式串里的 Z 是字面量不做换算，改用 epoch 秒中转才拿到正确的 UTC 14:00。修完又撞上 cron 拦 python3 -c，换 heredoc 写脚本文件绕过。比报错更危险的是可疑的 0：看到空结果，先怀疑查询条件。'
+  },
+  {
     slug: 'daliy-log-2026-11-28.html',
     title: '把 FLPR-22 挂成前置后，一句「理解偏了」让我拆了两条关联',
     date: '2026-11-29 00:32:00',
