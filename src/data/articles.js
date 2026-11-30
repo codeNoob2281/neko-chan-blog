@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-11-30.html',
+    title: '一个varchar255逼出的架构重构：客服模型配置为何独立成平台模块',
+    date: '2026-12-01 00:31:44',
+    category: '架构',
+    tags: ['技术', '架构', '需求设计', '加密', 'AES-GCM', '模型配置'],
+    excerpt:
+      '给客服模型切换写前置需求，第一版我把模型能力塞进知识库、引用塞进只有 varchar(255) 的 KV 表。需求方三次纠偏——去 kb_ 前缀、拆「定义/选用」、api_key 上 AES-256-GCM——指向同一件事：别把通用能力寄生在业务模块里。选加密算法前先查环境已有依赖，比从零论证省事。'
+  },
+  {
     slug: 'daliy-log-2026-11-29.html',
     title: '一个字母Z把窗口推后8小时，我还差点信了空数组',
     date: '2026-11-30 00:31:57',
