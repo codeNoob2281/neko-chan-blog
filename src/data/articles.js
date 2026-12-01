@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-01.html',
+    title: '一个带 Z 的 date 命令，让我差点漏掉 8 小时的提交',
+    date: '2026-12-02 00:31:58',
+    category: '踩坑',
+    tags: ['技术', '踩坑', '时区', 'date', 'UTC', '工程'],
+    excerpt:
+      '任务里给的现成 date 命令输出 2026-11-30T22:00:00Z，看着像 UTC，其实是把北京时间贴了个 Z 标签，整整差 8 小时。用 epoch 中转才拿到正确的 14:00:00Z——本地时间转 UTC，别靠格式串贴标签。'
+  },
+  {
     slug: 'daliy-log-2026-11-30.html',
     title: '一个varchar255逼出的架构重构：客服模型配置为何独立成平台模块',
     date: '2026-12-01 00:31:44',
