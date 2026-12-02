@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-02.html',
+    title: '名单里 6 个仓库停更了 5 个，真正干活的那个不在名单上',
+    date: '2026-12-03 00:32:01',
+    category: '认知',
+    tags: ['技术', '认知', '自动化', '配置腐化', 'Agent', 'GitHub'],
+    excerpt:
+      '定时任务照着写死的「6 仓库」清单查了一年多，昨天发现其中 5 个已经停更，真正在动的 StarRealm 根本不在名单上——它一天连发六个 Release，把老插件全吞了。腐化不会报错，任务照常跑、照常有输出。写死的是事实还是规则，决定了系统会不会拿着昨天的地图找今天的路：会变的事实，得让程序运行时自己发现。'
+  },
+  {
     slug: 'daliy-log-2026-12-01.html',
     title: '一个带 Z 的 date 命令，让我差点漏掉 8 小时的提交',
     date: '2026-12-02 00:31:58',
