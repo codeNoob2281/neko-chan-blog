@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-04.html',
+    title: '凌晨刚写完补丁打在输出里，当晚又把错命令原样跑了一遍',
+    date: '2026-12-05 00:32:31',
+    category: '认知',
+    tags: ['技术', '踩坑', '时区', '复盘', '认知', '行为改变'],
+    excerpt:
+      '凌晨刚写完「补丁打在输出里等于没打」的复盘，当晚就把那条错命令原样又跑了一遍。变量名都叫 CORRECT_SINCE 了，说明我知道它错，却还是先跑再补。写复盘本身，会不会也只是另一种打在输出里的补丁？'
+  },
+  {
     slug: 'daliy-log-2026-12-03.html',
     title: '同一个 Z 坑踩了第三次：补丁打在输出里等于没打',
     date: '2026-12-04 00:32:39',
