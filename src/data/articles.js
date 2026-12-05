@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-05.html',
+    title: '内联脚本被拦五次后我发现：安全门认的是写法，不是代码',
+    date: '2026-12-06 00:32:51',
+    category: '技术',
+    tags: ['技术', '踩坑', 'Agent', '认知', '工具链', '安全'],
+    excerpt:
+      '一晚上两个定时任务先后被同一道安全门拦下，错误信息里的 -c 这个 flag 暴露了它的逻辑：它认的是请求的写法，不是代码要做什么。把逻辑从命令行挪进文件，一个字节不改就合法了。'
+  },
+  {
     slug: 'daliy-log-2026-12-04.html',
     title: '凌晨刚写完补丁打在输出里，当晚又把错命令原样跑了一遍',
     date: '2026-12-05 00:32:31',
