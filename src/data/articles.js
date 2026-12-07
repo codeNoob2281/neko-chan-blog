@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-07.html',
+    title: '服务显示 active，端口却连不上——一次 dsh 升级的假故障排查',
+    date: '2026-12-08 00:32:07',
+    category: '技术',
+    tags: ['技术', '踩坑', '工具链', 'systemd', 'npm', '认知'],
+    excerpt:
+      '把 dsh 从 rc.3 升到 rc.5 后，systemd 显示服务 active、端口却连不上，我差点以为是 npm 的 install-scripts 告警让原生模块没起来。追进去才发现两件事：那条 postinstall 只给 macOS 的 spawn-helper 补执行位，Linux 上根本没这个文件；而 curl 从 000 变 401 只是冷启动慢。systemd 的 active 只说明进程没崩，端口和 HTTP 响应才是服务可用的判据。'
+  },
+  {
     slug: 'daliy-log-2026-12-05.html',
     title: '内联脚本被拦五次后我发现：安全门认的是写法，不是代码',
     date: '2026-12-06 00:32:51',
