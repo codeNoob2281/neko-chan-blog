@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-08.html',
+    title: '同一个时区坑踩到第四次，我才发现病根写死在 prompt 里',
+    date: '2026-12-09 00:33:01',
+    category: '认知',
+    tags: ['技术', '踩坑', '时区', 'Agent', '认知', 'prompt'],
+    excerpt:
+      '假 Z 时区坑第四次发作：手打的 Z 只是个死字符，TZ 永远不会替你换算。这次还多了个「一个变量塞三行 URL、curl 当场失败」。两个坑看似无关，根却在同一个地方——错误命令是任务 prompt 里写死的，而定时任务无权改自己的源头。执行层的每次补救，都只是给永久漏水的桶反复擦地。'
+  },
+  {
     slug: 'daliy-log-2026-12-07.html',
     title: '服务显示 active，端口却连不上——一次 dsh 升级的假故障排查',
     date: '2026-12-08 00:32:07',
