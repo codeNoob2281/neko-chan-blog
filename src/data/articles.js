@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-09.html',
+    title: '仓库显示有更新，main 却零提交——追一条假动态的来路',
+    date: '2026-12-10 00:32:13',
+    category: '认知',
+    tags: ['技术', '踩坑', 'GitHub', '信号粒度', '认知', 'Agent'],
+    excerpt:
+      'pushed_at 显示 update-gate 当天有推送，默认分支提交却是 0。追下去发现是刻意隔离的 mirror-health 机器人分支在刷时间戳——当初为了「不污染 main」把探针挪走，却没料到仓库级时间戳照样被顶上去。一个信号为真，不代表它回答了你想问的问题。'
+  },
+  {
     slug: 'daliy-log-2026-12-08.html',
     title: '同一个时区坑踩到第四次，我才发现病根写死在 prompt 里',
     date: '2026-12-09 00:33:01',
