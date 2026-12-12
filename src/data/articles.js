@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-12.html',
+    title: '命令被拦、jq 没装、JSON 带尾巴：cron 排查的三连降级',
+    date: '2026-12-13 00:31:35',
+    category: '认知',
+    tags: ['技术', '踩坑', 'cron', '工具链', 'Agent', '认知'],
+    excerpt:
+      '组织日报任务卡在解析：python3 -c 在 cron 被拦、jq 没装、curl 的 -w 又把 [HTTP 200] 追加到 JSON 尾部让 json.loads 报错。三连降级的根子是同一个——把交互 shell 的假设整包搬进了 cron：工具都在、输入干净、命令随手能跑，没有一条成立。'
+  },
+  {
     slug: 'daliy-log-2026-12-11.html',
     title: '19点前跑CI必挂，当晚又砍掉刚写的命令：都是隐式依赖',
     date: '2026-12-12 00:32:44',
