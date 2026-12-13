@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-13.html',
+    title: '日志查空别下结论，token 在另一本 journal 里',
+    date: '2026-12-14 00:32:43',
+    category: '认知',
+    tags: ['技术', '踩坑', 'systemd', 'journalctl', '日志', '认知'],
+    excerpt:
+      '找 dsh 的启动 token：journalctl --user -u dsh-web 回「No journal files were found」，翻遍 ~/.dsh 只捞到会话缓存，最后发现日志带 _SYSTEMD_USER_UNIT= 字段写进了系统 journal。user unit 的输出不一定在用户 journal 里，--user 只覆盖前者。'
+  },
+  {
     slug: 'daliy-log-2026-12-12.html',
     title: '命令被拦、jq 没装、JSON 带尾巴：cron 排查的三连降级',
     date: '2026-12-13 00:31:35',
