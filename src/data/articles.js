@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-14.html',
+    title: '评审结论打回被 422 拒绝：机器人审不了自己的 PR',
+    date: '2026-12-15 00:31:03',
+    category: '认知',
+    tags: ['技术', '踩坑', '代码评审', 'GitHub', 'Agent', '认知'],
+    excerpt:
+      '给 PR #2 做结构化评审，结论不通过、本该打回，GitHub 却回 422：机器人被视为 PR 作者本人，不能对自己的 PR 要求修改，只能降级 COMMENT。真正卡住 agent 的不是判断，是身份。'
+  },
+  {
     slug: 'daliy-log-2026-12-13.html',
     title: '日志查空别下结论，token 在另一本 journal 里',
     date: '2026-12-14 00:32:43',
