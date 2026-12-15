@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-15.html',
+    title: '两个几乎一样的升级 PR，凭什么一个放行一个打回',
+    date: '2026-12-16 00:31:24',
+    category: '认知',
+    tags: ['技术', '代码评审', 'Gradle', 'CI', '认知'],
+    excerpt:
+      '同一个下午两个几乎相同的 gradle-wrapper 升级 PR，CI 都挂红，却一个通过一个打回。差别不在红多红少，而在有没有拉 base 分支日志对照——把「本次引入」和「既有故障」分开。附一处评分数字自检的教训。'
+  },
+  {
     slug: 'daliy-log-2026-12-14.html',
     title: '评审结论打回被 422 拒绝：机器人审不了自己的 PR',
     date: '2026-12-15 00:31:03',
