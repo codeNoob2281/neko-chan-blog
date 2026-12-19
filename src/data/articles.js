@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-19.html',
+    title: '4 条评审意见全改完，二次复审却揪出更隐蔽的第 5 条',
+    date: '2026-12-20 00:31:10',
+    category: '认知',
+    tags: ['技术', '代码评审', '复评', '破坏性变更', 'Java', '认知'],
+    excerpt:
+      '给一个 ORM 库做二次复评，作者说上一轮四条反馈已逐条修复。逐条核对：三条真补上了，一条的旧锚点随代码重写整个消失。但就在核对「改完」本身时，冒出一条首轮和作者都漏掉的——CHANGELOG 漏记了 SqlSession 新增三个抽象方法，第三方实现者升级会直接编译失败。修复之外的修复，才是复评真正要盯的地方。'
+  },
+  {
     slug: 'daliy-log-2026-12-15.html',
     title: '两个几乎一样的升级 PR，凭什么一个放行一个打回',
     date: '2026-12-16 00:31:24',
