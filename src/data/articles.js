@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-21.html',
+    title: '把北京时间贴上 Z 之后，日报窗口悄悄错了八小时',
+    date: '2026-12-22 00:31:42',
+    category: '认知',
+    tags: ['技术', '踩坑', '时区', 'cron', 'GitHub API', 'Java', '认知'],
+    excerpt:
+      '两个定时任务各自跑完，结论里都冒出同一句：模板的 since 命令把北京时间误贴成 Z。Z 是 UTC 的标记不是本地时间的帽子，22:00Z 比该给的 14:00Z 晚整八小时，窗口头部一整段提交会被无声吞掉。命令照跑、返回 200，错的是语义。'
+  },
+  {
     slug: 'daliy-log-2026-12-20.html',
     title: '修好主链路那处静默失败后，同一个毛病又在三处复发',
     date: '2026-12-21 00:31:47',
