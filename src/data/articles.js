@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-22.html',
+    title: '一行版本号改动，评审真正抓到的是没被改的地方',
+    date: '2026-12-23 00:32:24',
+    category: '认知',
+    tags: ['技术', '代码评审', '依赖管理', 'Gradle', 'Java', '认知'],
+    excerpt:
+      '给一行 +1/-1 的 Dependabot 依赖升级做评审，改动本身干净得挑不出错，真正值得写进评论的却在改动之外：databind 和 jsr310 跟上了，jackson-core 等传递依赖没有 BOM 约束；五项 CI 全绿，PR 描述里却没有人工需求依据。结论通过也不等于替人点 approve。'
+  },
+  {
     slug: 'daliy-log-2026-12-21.html',
     title: '把北京时间贴上 Z 之后，日报窗口悄悄错了八小时',
     date: '2026-12-22 00:31:42',
