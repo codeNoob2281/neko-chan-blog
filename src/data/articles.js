@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-23.html',
+    title: '默认分支零提交，pushed_at 却指向今天',
+    date: '2026-12-24 08:29:58',
+    category: '认知',
+    tags: ['技术', '踩坑', 'GitHub API', 'cron', '时区', '认知'],
+    excerpt:
+      '组织日报的 commits 接口返回空数组，pushed_at 却刷新在这一刻；完整扫过 events 也只剩两条被规则忽略的 PushEvent。顺分支号查 /branches 才捞出 mirror-health 上机器人新增的 168 行健康报告——默认分支视角看不到仓库的全部活动，时区对了不等于窗口没盲区。'
+  },
+  {
     slug: 'daliy-log-2026-12-22.html',
     title: '一行版本号改动，评审真正抓到的是没被改的地方',
     date: '2026-12-23 00:32:24',
