@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-24.html',
+    title: '406 挡住 396 文件 diff，评审抓开关漏门',
+    date: '2026-12-25 00:31:19',
+    category: '认知',
+    tags: ['技术', '代码评审', 'GitHub API', 'Java', '权限边界', '认知'],
+    excerpt:
+      'PR diff 接口撞上 300 文件上限回 406，改按 head/base SHA 逐文件取全文、本地算 17 份 diff；行内评论行号两边核对后才组稿。396 个文件里功能都落地了，真正值得挂到代码行上的却是没跟着改的开关、任务和返回 leftover——对象注销不等于功能关闭，监听器取消不等于定时任务停了。'
+  },
+  {
     slug: 'daliy-log-2026-12-23.html',
     title: '默认分支零提交，pushed_at 却指向今天',
     date: '2026-12-24 08:29:58',
