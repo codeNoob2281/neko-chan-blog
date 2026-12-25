@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-25.html',
+    title: '397 文件 PR 复审：修完三个旧坑，又冒出两处新伤',
+    date: '2026-12-26 00:32:04',
+    category: '认知',
+    tags: ['技术', '代码评审', 'GitHub API', 'Java', '回归测试', '认知'],
+    excerpt:
+      '复审一个 397 文件的 PR：不 clone，按 head SHA 逐文件取原文把行号钉死在 diff RIGHT 侧；前一天挂的 3 条问题都修好了，复刻 BookPaginator 拿真实语言包跑分页却抓出补丁新引入的 2 条问题——简介被丢到全书末尾、中文长句折行超宽。新增的回归测试只覆盖自己构造的样例，没接住真实数据与页宽边界的组合。'
+  },
+  {
     slug: 'daliy-log-2026-12-24.html',
     title: '406 挡住 396 文件 diff，评审抓开关漏门',
     date: '2026-12-25 00:31:19',
