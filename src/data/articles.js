@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-26.html',
+    title: 'cron 连挡五条管道命令，裸 curl 才捞出真提交',
+    date: '2026-12-27 00:37:46',
+    category: '认知',
+    tags: ['技术', '踩坑', 'cron', '安全边界', 'GitHub API', '自动化', '认知'],
+    excerpt:
+      '组织日报收尾时五条命令被 cron 安全门拦下：管道里的 python3 -c 和「刚下载文件紧接着执行」都算危险模式，无人值守又没人点批准。退回单条只读 curl 后，空数组与 pushed_at 的矛盾才把 mirror-health 分支上 21:15 的机器人提交捞了出来。'
+  },
+  {
     slug: 'daliy-log-2026-12-25.html',
     title: '397 文件 PR 复审：修完三个旧坑，又冒出两处新伤',
     date: '2026-12-26 00:32:04',
