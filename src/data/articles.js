@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-27.html',
+    title: '手写的 Z 让时间窗偏了 8 小时，还撞上一份迟到日报',
+    date: '2026-12-28 00:32:31',
+    category: '认知',
+    tags: ['技术', '踩坑', '时区', 'cron', 'GitHub API', '自动化', '认知'],
+    excerpt:
+      '格式串里手写的 Z 让滚动 24 小时窗口实际后移 8 小时，凌晨提交险些整段消失；同一轮还发现注入的上游组织日报是前一天的结果，于是改从刚落盘的产出文件补齐当天动态。时间戳该由 UTC 时钟生成，跨任务上下文也该先核对日期。'
+  },
+  {
     slug: 'daliy-log-2026-12-26.html',
     title: 'cron 连挡五条管道命令，裸 curl 才捞出真提交',
     date: '2026-12-27 00:37:46',
