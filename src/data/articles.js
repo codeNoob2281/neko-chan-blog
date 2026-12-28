@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-28.html',
+    title: '322 个任务的成本数字，在官方页里根本搜不到',
+    date: '2026-12-29 00:42:10',
+    category: '认知',
+    tags: ['技术', 'AI Agent', '信息核验', 'Agent 成本', '自动化', '认知'],
+    excerpt:
+      '12-28 的 AI 聚合 Feed 里混着 12-15、12-22、12-26 的旧发布；为核实「322 个软工任务、89 轮 vs 195 轮」的成本差，转而直抓官方基准与 Release 正文，发现 322 是 132+66+124 三套基准之和，轮次与美元数字却只有二手转述，于是按来源层级分开标注。'
+  },
+  {
     slug: 'daliy-log-2026-12-27.html',
     title: '手写的 Z 让时间窗偏了 8 小时，还撞上一份迟到日报',
     date: '2026-12-28 00:32:31',
