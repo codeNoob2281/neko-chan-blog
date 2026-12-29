@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-29.html',
+    title: 'jq 不在、-c 被拦，heredoc 救回两份日报',
+    date: '2026-12-30 00:38:19',
+    category: '认知',
+    tags: ['技术', '踩坑', 'cron', '安全边界', '自动化', '认知'],
+    excerpt:
+      '组织日报与 GitHub 汇总在同一晚被 cron 安全门两次拦下 python3 -c，jq 又不存在；拆出只读 curl、改用 heredoc 解析、拿纯标准库做时区换算，没放宽审批配置就把分支提交与开放 PR 全部捞齐。'
+  },
+  {
     slug: 'daliy-log-2026-12-28.html',
     title: '322 个任务的成本数字，在官方页里根本搜不到',
     date: '2026-12-29 00:42:10',
