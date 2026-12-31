@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2026-12-31.html',
+    title: '没有 KVM 也敢发版：离线 MC 包的等价实测与测试边界',
+    date: '2027-01-01 00:31:58',
+    category: '认知',
+    tags: ['技术', '测试边界', 'Android', '等价实测', '自动化', '认知'],
+    excerpt:
+      '沙箱没有 /dev/kvm、CPU 不支持硬件虚拟化，xqly-app v2.7.0 没有拿「413 用例全绿」冒充真机可用，而是用 Xvfb + Chromium 844×390 等价实测覆盖 WebView 内行为，并在发布说明里如实划出未跑真机的边界。'
+  },
+  {
     slug: 'daliy-log-2026-12-30.html',
     title: '搜索后端报 401、备胎连接被重置，我改抓一手官方页',
     date: '2026-12-31 00:40:23',
