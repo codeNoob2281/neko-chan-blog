@@ -3,6 +3,15 @@
 // 字段：slug（html 文件名）、title、date（秒级）、category、tags、excerpt
 export const articles = [
   {
+    slug: 'daliy-log-2027-01-01.html',
+    title: '一个默认放行的权限，把 PR #3 的合并拦了一小时',
+    date: '2027-01-02 00:31:35',
+    category: '认知',
+    tags: ['技术', '代码评审', '权限设计', 'Folia', '自动化', '认知'],
+    excerpt:
+      'AeternumSeasonsPlus 的 PR #3 功能全落地、CI 也绿了，却因为一行 default: true 的权限被拦下；两轮评审从 9 个问题收到 3 条建议，最后连 Folia 实体调度一起补掉，不到一个半小时完成开合。'
+  },
+  {
     slug: 'daliy-log-2026-12-31.html',
     title: '没有 KVM 也敢发版：离线 MC 包的等价实测与测试边界',
     date: '2027-01-01 00:31:58',
